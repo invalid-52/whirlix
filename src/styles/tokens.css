@@ -1,0 +1,48 @@
+:root {
+  color-scheme: dark;
+  --bg-base: #080F13;
+  --bg-surface: #111E20;
+  --bg-raised: #192C2B;
+  --border-default: #2D473E;
+  --accent-primary: #C4FF62;
+  --accent-primary-ink: #080F13;
+  --accent-secondary: #68E3C1;
+  --accent-champagne: #D6B585;
+  --text-primary: #E8F3EF;
+  --text-muted: #A3B9B1;
+  --danger-color: #F87171;
+  --success-color: #68E3C1;
+
+  --font-display: 'Space Grotesk', 'Aptos Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', 'Aptos', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, monospace;
+  --font-scale: 1;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --motion-micro: 160ms;
+  --motion-panel: 260ms;
+  --shadow-panel: 0 20px 50px rgba(0, 0, 0, 0.36);
+  --shadow-wheel: 0 28px 70px rgba(0, 0, 0, 0.48);
+}
+
+[data-theme='paper'],
+[data-theme-kind='light'] {
+  color-scheme: light;
+  --danger-color: #B91C1C;
+  --success-color: #15803D;
+  --shadow-panel: 0 14px 34px rgba(19, 29, 25, 0.08);
+  --shadow-wheel: 0 20px 48px rgba(19, 29, 25, 0.14);
+}

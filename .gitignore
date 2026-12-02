@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.qa/
+.env
+.env.*
+*.log
+*.pem
+*.key
+whirlix-kit/
+whirlix-round2/
+PROJECT_NOTES.md
